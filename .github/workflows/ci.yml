@@ -125,10 +125,10 @@ jobs:
       # requests and their squash commits are reviewed on their content, as in the catalog's
       # pr-title. The job still passes, so automerge can wait for it.
       - if: github.event.pull_request.user.login != 'dependabot[bot]' && github.event.head_commit.author.username != 'dependabot[bot]'
-        uses: GregoireF/ship-it/actions/check-title@774c758171f9e255e79a9321e5e654848a856902 # v0.1.2
+        uses: GregoireF/ship-it/actions/check-title@7aae474504d67a959c6ed7db604b3ceec78ccd46 # v0.2.0
         with:
           title: ${{ steps.header.outputs.title }}
-          version: "0.1.2"
+          version: "0.2.0"
           verify-attestation: "true"
         env:
           GH_TOKEN: ${{ github.token }}
