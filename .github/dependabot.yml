@@ -17,6 +17,6 @@ updates:
       actions:
         patterns: ["*"]
     commit-message:
-      prefix: "⬆️ build"
+      prefix: "👷 ci"
       include: scope
     labels: []

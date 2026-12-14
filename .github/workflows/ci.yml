@@ -120,8 +120,12 @@ jobs:
             printf '%s\n' "$header"
             echo "EOF_TITLE"
           } >> "$GITHUB_OUTPUT"
-      # ship-it's own parser: `✨ feat(scope): subject`, header <= 72 characters.
-      - uses: GregoireF/ship-it/actions/check-title@774c758171f9e255e79a9321e5e654848a856902 # v0.1.2
+      # ship-it's own parser: `✨ feat(scope): subject`, header <= 72 characters. Dependabot
+      # writes "Bump x from 1.2.3 to 1.2.4", which the parser refuses for its capital: its pull
+      # requests and their squash commits are reviewed on their content, as in the catalog's
+      # pr-title. The job still passes, so automerge can wait for it.
+      - if: github.event.pull_request.user.login != 'dependabot[bot]' && github.event.head_commit.author.username != 'dependabot[bot]'
+        uses: GregoireF/ship-it/actions/check-title@774c758171f9e255e79a9321e5e654848a856902 # v0.1.2
         with:
           title: ${{ steps.header.outputs.title }}
           version: "0.1.2"
