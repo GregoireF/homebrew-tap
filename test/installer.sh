@@ -13,7 +13,8 @@ script="${1:?usage: test/installer.sh path/to/install.sh}"
 work="$(mktemp -d)"
 trap 'rm -rf "${work}"' EXIT INT TERM
 
-fail() {
+fail()
+{
   printf 'FAIL: %s\n' "$*" >&2
   exit 1
 }
@@ -23,8 +24,10 @@ tools="$(sed -n 's/^# Tools: //p' "${script}" | tr ',' '\n' | awk '{print $1}')"
 first="$(printf '%s\n' "${tools}" | head -n 1)"
 
 musl=0
-# musl's ldd exits 1 on --version; under pipefail that sank the match.
-if { ldd --version 2>&1 || true; } | grep -qi musl; then musl=1; fi
+# musl's ldd exits 1 on --version; under pipefail that sank the match. A here-string, not a
+# pipe: grep -q may exit before ldd ends, and pipefail would then fail the test (SC2337).
+ldd_version="$(ldd --version 2>&1 || true)"
+if grep -qi musl <<<"${ldd_version}"; then musl=1; fi
 
 for tool in ${tools}
 do
