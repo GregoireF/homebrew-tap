@@ -13,7 +13,7 @@ body:
     id: tool
     attributes:
       label: Tool and version
-      placeholder: ship 0.1.2
+      placeholder: ship 0.2.0
     validations:
       required: true
   - type: textarea
