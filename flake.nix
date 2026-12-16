@@ -7,7 +7,7 @@
 # Every package is the prebuilt release archive the tap verified and
 # install-tested, pinned by its hash.
 {
-  description = "GregoireF tools, prebuilt and verified (addlicense 1.0.1, kiwa 0.1.0, ship 0.1.2)";
+  description = "GregoireF tools, prebuilt and verified (addlicense 1.0.1, kiwa 0.1.0, ship 0.2.0)";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
 
@@ -72,26 +72,26 @@
           };
         };
         ship = {
-          version = "0.1.2";
+          version = "0.2.0";
           description = "You write the code, ship handles git and GitHub";
           homepage = "https://github.com/GregoireF/ship-it";
           binaries = [ "ship" ];
           archives = {
             linux_amd64 = {
-              url = "https://github.com/GregoireF/ship-it/releases/download/v0.1.2/ship_0.1.2_linux_amd64.tar.gz";
-              hash = "sha256-55LbtyLsG4v3Kowz4djh0vT/N6DR1IMtE1fmk0J1vUI=";
+              url = "https://github.com/GregoireF/ship-it/releases/download/v0.2.0/ship_0.2.0_linux_amd64.tar.gz";
+              hash = "sha256-rBN2Bvl3qi3dkIlKxvE6IFrI5pzFbLrsyBdGT9EI/vQ=";
             };
             linux_arm64 = {
-              url = "https://github.com/GregoireF/ship-it/releases/download/v0.1.2/ship_0.1.2_linux_arm64.tar.gz";
-              hash = "sha256-K53UNcn9LxjW/P8QVvO7y6mg2SwnAJqlXHPqHVf52qo=";
+              url = "https://github.com/GregoireF/ship-it/releases/download/v0.2.0/ship_0.2.0_linux_arm64.tar.gz";
+              hash = "sha256-kLytoiLAmvhbv51syMVassBIQuoOLpYJu8VZl9R+Rpw=";
             };
             darwin_amd64 = {
-              url = "https://github.com/GregoireF/ship-it/releases/download/v0.1.2/ship_0.1.2_darwin_amd64.tar.gz";
-              hash = "sha256-w2X12ydbK0uqWFno5nFSq4zUUMOaGO8LDrqJwog3JYc=";
+              url = "https://github.com/GregoireF/ship-it/releases/download/v0.2.0/ship_0.2.0_darwin_amd64.tar.gz";
+              hash = "sha256-mbfBGVwqjp3g1RmcUrKbmWD70IV3MmNA2v9zjbIOKQs=";
             };
             darwin_arm64 = {
-              url = "https://github.com/GregoireF/ship-it/releases/download/v0.1.2/ship_0.1.2_darwin_arm64.tar.gz";
-              hash = "sha256-Y3ktIo6ZI451/ntB5KrOdVaD4Sdmuqk65wEkOEFusYY=";
+              url = "https://github.com/GregoireF/ship-it/releases/download/v0.2.0/ship_0.2.0_darwin_arm64.tar.gz";
+              hash = "sha256-MvKZce4dCPu1uhZpbPVsGh3ToL4h6N/OSLgcbgbGK64=";
             };
           };
         };
