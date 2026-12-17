@@ -26,7 +26,7 @@ gh repo edit GregoireF/<repo> --add-topic gregoiref-tap
 
 Within 30 minutes, sync runs `bin/tap discover --add`: it infers the entry
 from the latest release (archives per platform, checksums file, binary,
-licence, verification level, WinGet id), then verifies, install-tests and
+license, verification level, WinGet id), then verifies, install-tests and
 publishes it like any version. A repository whose entry cannot be inferred
 is skipped with a message in the sync log: add it by hand.
 
