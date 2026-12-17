@@ -3,6 +3,7 @@
 [![CI](https://github.com/GregoireF/homebrew-tap/actions/workflows/ci.yml/badge.svg)](https://github.com/GregoireF/homebrew-tap/actions/workflows/ci.yml)
 [![Install tests](https://github.com/GregoireF/homebrew-tap/actions/workflows/install-test.yml/badge.svg)](https://github.com/GregoireF/homebrew-tap/actions/workflows/install-test.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/GregoireF/homebrew-tap/badge)](https://scorecard.dev/viewer/?uri=github.com/GregoireF/homebrew-tap)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](#license)
 
 The command-line tools of [GregoireF](https://github.com/GregoireF) for
 Homebrew, Scoop, WinGet, Nix, aqua and a plain `install.sh`, from one
@@ -62,8 +63,9 @@ walks through it, checks included.
 ## Verify
 
 ```sh
-gh attestation verify ship_0.1.2_linux_amd64.tar.gz --repo GregoireF/ship-it   # the archive
-gh attestation verify Formula/ship.rb --repo GregoireF/homebrew-tap             # the formula
+gh release download -R GregoireF/ship-it -p 'ship_*_linux_amd64.tar.gz'      # the latest archive
+gh attestation verify ship_*_linux_amd64.tar.gz --repo GregoireF/ship-it    # its provenance
+gh attestation verify Formula/ship.rb --repo GregoireF/homebrew-tap         # the formula
 ```
 
 More in [Verify a download](docs/how-to/verify-a-download.md) and the
@@ -74,7 +76,8 @@ More in [Verify a download](docs/how-to/verify-a-download.md) and the
 Nobody edits what this repository serves. [`tools.yml`](tools.yml) says how
 to package each tool; every 30 minutes `sync.yml` looks for new stable
 releases, verifies them, writes every package manager's files, installs
-them on 13 runners, then commits them, signed, straight to `main`.
+them in 13 jobs on macOS, Linux and Windows runners, then commits them,
+signed, straight to `main`.
 
 ```mermaid
 flowchart LR
@@ -86,14 +89,27 @@ flowchart LR
 ```
 
 Nightly, every published version is reinstalled and its provenance checked
-again; a problem opens an issue that closes itself once fixed. A tool joins
-by getting the `gregoiref-tap` topic. Details:
+again; a problem opens an issue that closes itself once fixed. A new tool
+joins by getting the `gregoiref-tap` topic, which sync looks for, or by
+`bin/tap add`; once in `tools.yml`, a tool is followed with or without the
+topic ([add a tool](docs/how-to/add-a-tool.md)). Details:
 [how publishing works](docs/explanation/how-publishing-works.md),
 [ARCHITECTURE.md](ARCHITECTURE.md), [ROADMAP.md](ROADMAP.md), and the rest of
 the [documentation](docs/).
 
+## Security
+
+Report a vulnerability privately, as [SECURITY.md](SECURITY.md) describes,
+never in a public issue. [Verify](#verify) shows how to check what the tap
+serves.
+
+## Contributing
+
 An install problem? [Open an issue](https://github.com/GregoireF/homebrew-tap/issues/new/choose).
-A bug in a tool itself belongs to that tool's repository.
+A bug in a tool itself belongs to that tool's repository. The fleet's
+[contributing guide](https://github.com/GregoireF/.github/blob/main/CONTRIBUTING.md)
+lists what a pull request needs, and [AGENTS.md](AGENTS.md) how the
+generated files are made.
 
 ## License
 
