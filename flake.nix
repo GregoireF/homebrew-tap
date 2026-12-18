@@ -7,7 +7,7 @@
 # Every package is the prebuilt release archive the tap verified and
 # install-tested, pinned by its hash.
 {
-  description = "GregoireF tools, prebuilt and verified (addlicense 1.0.1, kiwa 0.1.0, ship 0.2.0)";
+  description = "GregoireF tools, prebuilt and verified (addlicense 1.1.0, kiwa 0.1.0, ship 0.2.0)";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
 
@@ -24,26 +24,26 @@
 
       tools = {
         addlicense = {
-          version = "1.0.1";
+          version = "1.1.0";
           description = "Fast, minimal license header manager for monorepos and CI pipelines";
           homepage = "https://github.com/GregoireF/addlicense";
           binaries = [ "addlicense" ];
           archives = {
             linux_amd64 = {
-              url = "https://github.com/GregoireF/addlicense/releases/download/v1.0.1/addlicense_linux_amd64.tar.gz";
-              hash = "sha256-VFFnINm/c1Dy7Zdpljhwj4NHhDNijBFHEqBHyL3z2h0=";
+              url = "https://github.com/GregoireF/addlicense/releases/download/v1.1.0/addlicense_linux_amd64.tar.gz";
+              hash = "sha256-+u6cqRRn0RrwlWJ2KBUT/UfStnl5D+5YeshkF+EDYSY=";
             };
             linux_arm64 = {
-              url = "https://github.com/GregoireF/addlicense/releases/download/v1.0.1/addlicense_linux_arm64.tar.gz";
-              hash = "sha256-uiAmHC/nzWN/rdaVmgXoqfcPXp4scQafQQVBxrBdPwA=";
+              url = "https://github.com/GregoireF/addlicense/releases/download/v1.1.0/addlicense_linux_arm64.tar.gz";
+              hash = "sha256-mshOO4XqzgQMPpkq5dsooqhMagUi2aTiO4Ah8X/mby4=";
             };
             darwin_amd64 = {
-              url = "https://github.com/GregoireF/addlicense/releases/download/v1.0.1/addlicense_darwin_amd64.tar.gz";
-              hash = "sha256-8U0rqGB+KYitxYFVgA2XNlT4fEAx1Po9pnTG+OIamqU=";
+              url = "https://github.com/GregoireF/addlicense/releases/download/v1.1.0/addlicense_darwin_amd64.tar.gz";
+              hash = "sha256-/exEUwGmERTNt0HnQRufLZEP+i6VqYVMGySntVHh5g8=";
             };
             darwin_arm64 = {
-              url = "https://github.com/GregoireF/addlicense/releases/download/v1.0.1/addlicense_darwin_arm64.tar.gz";
-              hash = "sha256-PwYkADG4y0ufAwoBPsxtjsgMvzacRBpmAWJmU7UqJjg=";
+              url = "https://github.com/GregoireF/addlicense/releases/download/v1.1.0/addlicense_darwin_arm64.tar.gz";
+              hash = "sha256-wAtd72bvoMn3c0dscgXTKepqH/QsHNyUyNjWW3ZZkkM=";
             };
           };
         };

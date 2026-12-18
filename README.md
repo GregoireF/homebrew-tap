@@ -21,7 +21,7 @@ Linux and Windows, before it was published.
 
 | Tool | Description | Version | Homebrew | Scoop | Verified with |
 | --- | --- | --- | --- | --- | --- |
-| [`addlicense`](https://github.com/GregoireF/addlicense) | Fast, minimal license header manager for monorepos and CI pipelines | [1.0.1](https://github.com/GregoireF/addlicense/releases/tag/v1.0.1) | `brew install gregoiref/tap/gregoiref-addlicense` | `scoop install gregoiref/addlicense` | SHA-256 |
+| [`addlicense`](https://github.com/GregoireF/addlicense) | Fast, minimal license header manager for monorepos and CI pipelines | [1.1.0](https://github.com/GregoireF/addlicense/releases/tag/v1.1.0) | `brew install gregoiref/tap/gregoiref-addlicense` | `scoop install gregoiref/addlicense` | SHA-256 |
 | [`kiwa`](https://github.com/GregoireF/kiwa) | Find any project, run any task: workspace launcher for humans and AI agents | [0.1.0](https://github.com/GregoireF/kiwa/releases/tag/v0.1.0) | `brew install gregoiref/tap/kiwa` | `scoop install gregoiref/kiwa` | SLSA provenance |
 | [`ship`](https://github.com/GregoireF/ship-it) | You write the code, ship handles git and GitHub | [0.2.0](https://github.com/GregoireF/ship-it/releases/tag/v0.2.0) | `brew install gregoiref/tap/ship` | `scoop install gregoiref/ship` | SLSA provenance |
 

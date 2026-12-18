@@ -1,19 +1,19 @@
 {
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Fast, minimal license header manager for monorepos and CI pipelines",
   "homepage": "https://github.com/GregoireF/addlicense",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/GregoireF/addlicense/releases/download/v1.0.1/addlicense_windows_amd64.zip",
-      "hash": "42b316c19de4f74551d804c6c1a790f2a88a284700f6410244f4719a44a7979c",
+      "url": "https://github.com/GregoireF/addlicense/releases/download/v1.1.0/addlicense_windows_amd64.zip",
+      "hash": "718280d6730e9a6bc6f6fbbc806a55dab0b4d391f1386d05388e4338567bfe86",
       "bin": [
         "addlicense.exe"
       ]
     },
     "arm64": {
-      "url": "https://github.com/GregoireF/addlicense/releases/download/v1.0.1/addlicense_windows_arm64.zip",
-      "hash": "dddf8b990081e8680947af0ea6dde163badbd1a724188704fd386e9168ed63ce",
+      "url": "https://github.com/GregoireF/addlicense/releases/download/v1.1.0/addlicense_windows_arm64.zip",
+      "hash": "7c0901410abb974fa094a9800df897ade3a0dd3f844a2283bd742fba39451f17",
       "bin": [
         "addlicense.exe"
       ]
